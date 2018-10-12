@@ -2,6 +2,8 @@
 When comparing equal numbers which have different representation (like, I32 and U32), assert "is equal" fails. Although, normal LabVIEW comparison passes. This behavior is not documented, nor is it expected by users; it's confusing.
 ![assert equal numbers](https://user-images.githubusercontent.com/1911151/39705700-75307f76-520f-11e8-951a-e8a3413b0d03.png)
 
+Note: This was reported in [Issue #21](https://github.com/JKISoftware/Caraya/issues/21)
+
 # Assumptions
 * Any users who have experienced this problem will have either (A) found a work-around (like explicit convert/coerce to type before calling Assert Equals) to the problem or (B) given up -- they won't simply let their tests fail because of this unexpected behavior
 * Nobody will have code in production that experiences this error and will rely on us to fix the issue (based on the previous assumption that people won't let their tests fail because of this unexpected behavior)
