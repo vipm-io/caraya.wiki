@@ -4,18 +4,18 @@ When comparing equal numbers which have different representation (like, I32 and 
 
 Note: This was reported in [Issue #21](https://github.com/JKISoftware/Caraya/issues/21)
 
-# Assumptions
+# Solution
+The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI. At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type.
+
+## Assumptions
 * Any users who have experienced this problem will have either (A) found a work-around (like explicit convert/coerce to type before calling Assert Equals) to the problem or (B) given up -- they won't simply let their tests fail because of this unexpected behavior
 * Nobody will have code in production that experiences this error and will rely on us to fix the issue (based on the previous assumption that people won't let their tests fail because of this unexpected behavior)
 * Some people may actually be relying on this behavior of failing the test if the type is different -- it's a low likelihood, but it's possible if a developer is writing a tool that is operating on variant data (a serialization tool, unit test framework, etc.) and trying to ensure data types match.
-
-# Solution
-The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI. At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type.
 
 ## About Deprecation
 When we deprecate a VI, we want to achieve two main things:
 1. We want users to not add the deprecated VI to their newly created code.
 2. We want existing users to see that the deprecated VI is no longer recommended and be able to easily learn about the new/recommended VI, and consider changing their code to use the new one.
 
-# Considerations
-* Performance: We don't want the equality comparison to be slow. So, we should probably only check the value-only based equality check (which will be slower), after the value+type check (which is fast) fails.
+## Considerations
+* Performance: We don't want the new VI to be slower than the exiting VI -- Caraya was built to be lightweight and fast. To achieve this, we should probably only check the value-only based equality check (which will be slower), after the value+type check (which is fast) fails.
