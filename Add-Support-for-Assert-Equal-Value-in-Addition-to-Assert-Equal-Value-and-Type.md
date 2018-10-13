@@ -4,7 +4,7 @@ When comparing equal numbers which have different representation (like, I32 and 
 
 Note: This was reported in [Issue #21](https://github.com/JKISoftware/Caraya/issues/21)
 
-# Solution
+# Proposed Solution
 The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI. At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type.
 
 ## Assumptions
@@ -14,8 +14,13 @@ The proposed solution is to deprecate the existing VI (remove it from the palett
 
 ## About Deprecation
 When we deprecate a VI, we want to achieve two main things:
-1. We want users to not add the deprecated VI to their newly created code.
-2. We want existing users to see that the deprecated VI is no longer recommended and be able to easily learn about the new/recommended VI, and consider changing their code to use the new one.
+1. We want users to not add the deprecated VI to any *new* code they create -- they should user the new VI.
+2. We want existing users to easily notice existing calls to the deprecated VI, so that they can learn that calling it is no longer recommended. They should then be able to o easily learn about the new/recommended VI, and consider changing their code to use the new one.
 
 ## Considerations
 * Performance: We don't want the new VI to be slower than the exiting VI -- Caraya was built to be lightweight and fast. To achieve this, we should probably only check the value-only based equality check (which will be slower), after the value+type check (which is fast) fails.
+
+# Alternative Solutions
+* Change the behavior of the existing VI so that it ignores type
+** Pros: Easy
+** Cons: Changes behavior of any existing tests and could cause problems for some users who rely on the type checking
