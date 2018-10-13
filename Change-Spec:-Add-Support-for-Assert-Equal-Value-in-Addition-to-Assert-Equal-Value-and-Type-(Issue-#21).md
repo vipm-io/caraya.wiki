@@ -5,7 +5,8 @@ When comparing equal numbers which have different representation (like, I32 and 
 Note: This was reported in [Issue #21](https://github.com/JKISoftware/Caraya/issues/21)
 
 # Proposed Solution
-The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI. At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type.
+* Deprecate Existing VI with Undesirable Behavior - The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI.
+* Create a New VI with Desired Behavior - At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type. This new VI will be added to the palette (in the same location the old/deprecated VI was in, previously.)
 
 ## Assumptions
 * Everyone Has Already Worked Around the Bug (if impacted) - Nobody will have code in production that experiences this error and will rely on us to fix the issue (i.e. people won't let their tests fail because of this unexpected behavior). 
