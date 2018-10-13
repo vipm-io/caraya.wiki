@@ -22,5 +22,5 @@ When we deprecate a VI, we want to achieve two main things:
 
 # Alternative Solutions
 * Change the behavior of the existing VI so that it ignores type
-** Pros: Easy
-** Cons: Changes behavior of any existing tests and could cause problems for some users who rely on the type checking
+  * Pros: Easy
+  * Cons: Changes behavior of any existing tests and could cause problems for some users who rely on the type checking
