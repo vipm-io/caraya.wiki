@@ -8,9 +8,8 @@ Note: This was reported in [Issue #21](https://github.com/JKISoftware/Caraya/iss
 The proposed solution is to deprecate the existing VI (remove it from the palette and change it's icon and documentation to reflect its deprecated status) so that users writing new code, will not add the existing VI to their newly created code/tests. Since the existing VI will still exist (even though it's not available on the palette), any existing code will continue to call the existing VI. At the same time, we will create a new VI that implements the new, desired behavior of checking for equal value while ignoring type.
 
 ## Assumptions
-* Any users who have experienced this problem will have either (A) found a work-around (like explicit convert/coerce to type before calling Assert Equals) to the problem or (B) given up -- they won't simply let their tests fail because of this unexpected behavior
-* Nobody will have code in production that experiences this error and will rely on us to fix the issue (based on the previous assumption that people won't let their tests fail because of this unexpected behavior)
-* Some people may actually be relying on this behavior of failing the test if the type is different -- it's a low likelihood, but it's possible if a developer is writing a tool that is operating on variant data (a serialization tool, unit test framework, etc.) and trying to ensure data types match.
+* Everyone Has Already Worked Around the Bug (if impacted) - Nobody will have code in production that experiences this error and will rely on us to fix the issue (i.e. people won't let their tests fail because of this unexpected behavior). 
+* Some May Rely on Existing Behavior - Some people may actually be relying on this behavior of failing the test if the type is different -- it's a low likelihood, but it's possible if a developer is writing a tool that is operating on variant data (a serialization tool, unit test framework, etc.) and trying to ensure data types match.
 
 ## About Deprecation
 When we deprecate a VI, we want to achieve two main things:
