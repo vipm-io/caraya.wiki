@@ -1,4 +1,4 @@
-A test suite is a session of tests which contain assertions. Caraya automatically creates an unnamed suite if no explicitly defined, but using the "Define Test Suite" methods allow the developer to configure the suite to a non-default state.
+A test suite is a session of tests which contain assertions. Caraya automatically creates an unnamed test suite if none is explicitly defined.  Developers can configure the test suite using the "Define Test Suite" methods, if the default test suite as needed.
 
 # Test Suite Palette
 
