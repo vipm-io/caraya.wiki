@@ -1,1 +1,0 @@
-Moved here: https://github.com/JKISoftware/Caraya/issues/25
