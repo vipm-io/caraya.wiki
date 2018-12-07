@@ -6,3 +6,6 @@ Useful Pages and Links
 User Guides
 * [Running Caraya Tests in a Built LabVIEW Application (EXE)](https://github.com/JKISoftware/Caraya/wiki/Running-Caraya-Tests-in-a-Built-LabVIEW-Application-(EXE))
 * [Defining a Test Suite](https://github.com/JKISoftware/Caraya/wiki/Defining-a-Test-Suite)
+
+Release Notes
+* [Caraya 0.6.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-0.6.0-Release-Notes)
