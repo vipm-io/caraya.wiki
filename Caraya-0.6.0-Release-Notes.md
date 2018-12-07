@@ -5,14 +5,14 @@ Now, there's a single PolyVI for Assert that shows a menu of available options. 
 ![image](https://user-images.githubusercontent.com/381432/49620640-b1d84d00-f976-11e8-8108-efeb37bd91c3.png)
 
 ## Custom test reports (e.g. JUnit)
-Now, the Test Suite function allows you to pass in a custom Test Report class that allows you to format your test results any way you choose. And, we've even included a very simple JUnit test report, so you can see how this work. To create your own test report, goto the Tools Menu and select _Tools >> Caraya >> Create Test Report From Template..._
+Now, the Test Suite function allows you to pass in a custom Test Report class that allows you to format your test results any way you choose. And, we've even included a very simple JUnit test report, so you can see how this work. To create your own test report, goto the Tools Menu and select _Tools >> Caraya >> Create Test Report From Template..._  See [here](https://github.com/JKISoftware/Caraya/wiki/Defining-a-Test-Suite) for more details on how to create your own test report format.
 
 ![image](https://user-images.githubusercontent.com/381432/49620740-1b585b80-f977-11e8-8676-8bcf0f9f9381.png)
 
 ![image](https://user-images.githubusercontent.com/381432/49620781-42169200-f977-11e8-9399-2526b9ec6600.png)
 
 ## Run Caraya in a Deployed Executable (Built EXE)
-Now, it's possible to include and run Caraya tests inside a deployed (built) executable (EXE) application. This opens up a lot of possibilities for testing functionality inside of deployed applications.
+Now, it's possible to include and run Caraya tests inside a deployed (built) executable (EXE) application. This opens up a lot of possibilities for testing functionality inside of deployed applications. See [here](https://github.com/JKISoftware/Caraya/wiki/Running-Caraya-Tests-in-a-Built-LabVIEW-Application-(EXE)) for more details.
 
 ## Equality Comparison by Value, Value and Type, or Type
 Previously, the Equality Comparison was by Value and Type, which meant that (for example) comparing a U32 and I32 would fail, regardless if they had the same numeric value. Now, there are separate functions that allow comparing equality by Value, Value and Type, or Type.
