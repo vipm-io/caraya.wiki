@@ -7,6 +7,7 @@ User Guides
 * [Running Caraya Tests in a Built LabVIEW Application (EXE)](https://github.com/JKISoftware/Caraya/wiki/Running-Caraya-Tests-in-a-Built-LabVIEW-Application-(EXE))
 * [Defining a Test Suite](https://github.com/JKISoftware/Caraya/wiki/Defining-a-Test-Suite)
 * [Creating Custom Test Reports](https://github.com/JKISoftware/Caraya/wiki/Creating-Custom-Test-Reports)
+* [Command Line Interface API](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface)
 
 Release Notes
 * [Caraya 0.6.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-0.6.0-Release-Notes)
