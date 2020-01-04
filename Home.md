@@ -11,4 +11,4 @@ User Guides
 
 Release Notes
 * [Caraya 0.6.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-0.6.0-Release-Notes)
-* [Caraya 1.0.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.0-Release-Notes)
+* [Caraya 1.0.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.0-Release-Notes)- beta
