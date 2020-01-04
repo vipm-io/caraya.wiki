@@ -15,6 +15,7 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 
 ## Test Runner Error (7100 - 7199)
 * 7100: Cannot use the linker info in the Run time engine.
+* 7101: At least one test is not in a runnable state.
 
 ## Batch Tester Error (7200 - 7229)
 * 7200: Generic Test Manager error (ex: Unhandled state)
