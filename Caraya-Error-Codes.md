@@ -22,3 +22,6 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 ## Test Report Error (7230 - 7249)
 * 7230: Generic Test Report error
 * 7231: Invalid report path
+* 7232: Report path is empty or relative. Use an absolute path.
+* 7233: Unexpected file type.
+* 7234: Directory not found.
