@@ -20,7 +20,10 @@ _Add an image here for execution time option + example of test report_
 Now, it's possible to discover tests that are not part of a specific test suite and execute them sequentially. The method is slower that the strictly-defined test cases, but is flexible and allows for Command Line execution.
 
 ## Command Line Interface support
-Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file.
+Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file. Syntax is available in this Wiki page: [Command Line Interface](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface).
+
+## Documented Error Codes
+The 7000-7999 code range has been chosen for all Caraya framework errors. A wiki page has been created to keep track of those error codes. [Error Codes](https://github.com/JKISoftware/Caraya/wiki/Caraya-Error-Codes)
 
 ## Minor Fixes
 We've fixed some minor issues in the UI where sometimes an error dialog might occur.
@@ -40,11 +43,14 @@ Thanks to the community members for their issue reports, feature requests and/or
 * Carlo (@carlodri)
 * Cyril Gambini (@CygaLV)
 * Jim Kring (@jimkring)
+* kosist (@kosist)
 * Piotr Kruczkowski (@Primary-Key)
 * OlivierLabo (@OlivierLabo)
 * Matthew Jacobson (@jacobson3)
 * Omar Mussa (@omarmussa)
 * Francois Normandin (@francois-normandin)
+* Matt Pollock (@pollockm)
 * James D. Powell (@drjdpowell)
-* Chris Stryker (@ChrisStrikesAgain)
+* Chris Stryker (@ChrisStrykesAgain)
 * Sam Taggart (@stagg54)
+
