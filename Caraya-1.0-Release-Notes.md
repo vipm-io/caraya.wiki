@@ -38,7 +38,7 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 53] Fixed issues with comparison (greater/less) of variant representations when integers and floats were compared
 
 # Contributors
-Thanks to the community members for their issue reports, feature requests and/or code contributions for this release: 
+Thanks to the community members for their issue reports, feature requests, code contributions and/or review/testing of beta versions for this release: 
 
 * Carlo (@carlodri)
 * Cyril Gambini (@CygaLV)
