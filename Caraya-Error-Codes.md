@@ -17,6 +17,8 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 * 7100: Cannot use the linker info in the Run time engine.
 * 7101: At least one test is not in an executable state.
 * 7102: At least one test is not in a scope that allows it to be run programmatically.
+* 7103: Project reference is invalid
+* 7104: Function is not available in a real-time target
 
 ## Batch Tester Error (7200 - 7229)
 * 7200: Generic Test Manager error (ex: Unhandled state)
