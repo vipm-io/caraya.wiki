@@ -22,6 +22,9 @@ Now, it's possible to discover tests that are not part of a specific test suite 
 ## Command Line Interface support
 Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file. Syntax is available in this Wiki page: [Command Line Interface](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface).
 
+## Quick Drop plugin
+Caraya now installs a quick-drop plugin (Ctrl-U) which runs all Caraya Unit Tests found in the active project. Optionally, the text in the QuickDrop combo box serves to match the best virtual folder to run tests from. Default behavior is to run all tests under "My Computer".
+
 ## Documented Error Codes
 The 7000-7999 code range has been chosen for all Caraya framework errors. A wiki page has been created to keep track of those error codes. [Error Codes](https://github.com/JKISoftware/Caraya/wiki/Caraya-Error-Codes)
 
@@ -36,6 +39,7 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 47] Double-clicking on assertion result in Test Manager now works after VI has left memory for lvlibs inside lvlibs.
 * [Fix: 50] Updated the Math Test Suite to use non-deprecated method for Test Report
 * [Fix: 53] Fixed issues with comparison (greater/less) of variant representations when integers and floats were compared
+* [Fix: 65] Restored RT compatibility for Process VI after CLI integration
 
 # Contributors
 Thanks to the community members for their issue reports, feature requests, code contributions and/or review/testing of beta versions for this release: 
