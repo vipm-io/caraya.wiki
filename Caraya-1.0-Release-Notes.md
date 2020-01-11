@@ -16,8 +16,14 @@ In this version, we've extended the report to include an optional "Execution Tim
 
 _Add an image here for execution time option + example of test report_
 
-## Programmatic discovery and execution of tests by source folder
-Now, it's possible to discover tests that are not part of a specific test suite and execute them sequentially. The method is slower that the strictly-defined test cases, but is flexible and allows for Command Line execution.
+## Programmatic discovery and execution of tests by source folder or project reference
+Caraya introduces a Test Runner base class which declinates in three flavors: Folder, Project and Collection.
+This enhancement allows programmatic discovery of tests that are not part of a specific test suite (nested Test suites are still not supported) and execute those tests programmatically in a sequential manner. 
+* The "Test Runner.Folder" implementation works on disk and discover all tests under a specific folder, recursively or not. 
+* The "Test Runner.Project" implementation works on a project reference and discovers all tests under a specific virtual folder. 
+* The "Test Runner.Collection" allows for a collection of Test Runners to be configured and run as a single object. This feature is for advanced users who will want to have flexibility in defining their own test automation integrations from multiple sources.
+
+The "Test Runner" method is slower that the strictly-defined test cases, but is flexible and allows for Command Line execution and Quick Drop plugin integration.  
 
 ## Command Line Interface support
 Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file. Syntax is available in this Wiki page: [Command Line Interface](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface).
