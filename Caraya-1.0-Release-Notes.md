@@ -46,10 +46,12 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 50] Updated the Math Test Suite to use non-deprecated method for Test Report
 * [Fix: 53] Fixed issues with comparison (greater/less) of variant representations when integers and floats were compared
 * [Fix: 65] Restored RT compatibility for Process VI after CLI integration
+& [Fix: 68] Fixed an issue where the number of skipped and failed tests in JUnit report were wrong.
 
 # Contributors
 Thanks to the community members for their issue reports, feature requests, code contributions and/or review/testing of beta versions for this release: 
 
+* arjen-hiemstra (@arjen-hiemstra)
 * Carlo (@carlodri)
 * Cyril Gambini (@CygaLV)
 * Jim Kring (@jimkring)
