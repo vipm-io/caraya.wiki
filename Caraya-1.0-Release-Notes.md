@@ -41,12 +41,12 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 4] Fixed the intermittent error 1 when destroying Test Suites
 * [Fix: 34] Added an optional "Execution Time (us)" terminal to assertion methods for reporting
 * [Fix: 40] Assertions are now sorted in order they occur instead of ascending alphabetically
-* [Fix: 44] Fixed the conditions that overewrote assertions when test names were identical
+* [Fix: 44] Fixed the conditions that overwrote assertions when test names were identical
 * [Fix: 47] Double-clicking on assertion result in Test Manager now works after VI has left memory for lvlibs inside lvlibs.
 * [Fix: 50] Updated the Math Test Suite to use non-deprecated method for Test Report
 * [Fix: 53] Fixed issues with comparison (greater/less) of variant representations when integers and floats were compared
 * [Fix: 65] Restored RT compatibility for Process VI after CLI integration
-& [Fix: 68] Fixed an issue where the number of skipped and failed tests in JUnit report were wrong.
+* [Fix: 68] Fixed an issue where the number of skipped and failed tests in JUnit report were wrong.
 
 # Contributors
 Thanks to the community members for their issue reports, feature requests, code contributions and/or review/testing of beta versions for this release: 
