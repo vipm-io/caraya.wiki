@@ -12,6 +12,7 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 * 7000: Generic Test Manager error (ex: Unhandled state)
 * 7001: Non-existent User Application Data folder
 * 7002: Test Suite failed
+* 7003: Test Manager shutdown timed out 
 
 ## Test Runner Error (7100 - 7199)
 * 7100: Cannot use the linker info in the Run time engine.
