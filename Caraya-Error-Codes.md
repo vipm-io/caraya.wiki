@@ -13,6 +13,8 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 * 7001: Non-existent User Application Data folder
 * 7002: Test Suite failed
 * 7003: Test Manager shutdown timed out 
+* 7004: Cannot find assertion's caller path
+* 7005: Cannot open assertion's caller block diagram
 
 ## Test Runner Error (7100 - 7199)
 * 7100: Cannot use the linker info in the Run time engine.
