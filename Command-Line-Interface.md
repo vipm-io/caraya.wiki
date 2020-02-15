@@ -17,4 +17,6 @@ Example:  (Source folder: Caraya Assert Tests + Output file on desktop with JUni
 `C:\Program Files (x86)\National Instruments\LabVIEW 2014\LabVIEW.exe "C:\Projects\JKI\Caraya\src\Caraya CLI.vi" -- -s "C:\Projects\JKI\Caraya\src\tests\asserts" -x "C:\Users\<your username>\Desktop\All Tests.xml" -v 0`
 
 
-Example of extending the CLI Caraya utility:  https://github.com/LabVIEW-Open-Source/Caraya-CLI-extension
+## Other example applications:
+
+* Example of extending the CLI Caraya utility:  https://github.com/LabVIEW-Open-Source/Caraya-CLI-extension
