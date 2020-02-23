@@ -49,7 +49,7 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 68] Fixed an issue where the number of skipped and failed tests in JUnit report were wrong.
 
 # Contributors
-Thanks to the community members for their issue reports, feature requests, code contributions and/or review/testing of beta versions for this release: 
+Thanks to the community members for their issue reports, feature requests, code contributions, offline discussions and/or review&testing of beta versions for this release: 
 
 * arjen-hiemstra (@arjen-hiemstra)
 * Carlo (@carlodri)
@@ -59,6 +59,7 @@ Thanks to the community members for their issue reports, feature requests, code 
 * Piotr Kruczkowski (@Primary-Key)
 * OlivierLabo (@OlivierLabo)
 * Matthew Jacobson (@jacobson3)
+* Tomi Maila (@tmaila)
 * Omar Mussa (@omarmussa)
 * Francois Normandin (@francois-normandin)
 * Matt Pollock (@pollockm)
