@@ -47,6 +47,7 @@ We've fixed some minor issues in the UI where sometimes an error dialog might oc
 * [Fix: 53] Fixed issues with comparison (greater/less) of variant representations when integers and floats were compared
 * [Fix: 65] Restored RT compatibility for Process VI after CLI integration
 * [Fix: 68] Fixed an issue where the number of skipped and failed tests in JUnit report were wrong.
+* [Fix: 79] Added XML escaping to ensure JUnit parses correctly
 
 # Contributors
 Thanks to the community members for their issue reports, feature requests, code contributions, offline discussions and/or review&testing of beta versions for this release: 
