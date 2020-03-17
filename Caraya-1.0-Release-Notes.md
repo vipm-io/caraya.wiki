@@ -17,13 +17,18 @@ In this version, we've extended the report to include an optional "Execution Tim
 _Add an image here for execution time option + example of test report_
 
 ## Programmatic discovery and execution of tests by source folder or project reference
-Caraya introduces a Test Runner base class which declinates in three flavors: Folder, Project and Collection.
+Caraya introduces a Test Runner base class which declinates in three flavors available in the palette: Folder, Project and Collection.
 This enhancement allows programmatic discovery of tests that are not part of a specific test suite (nested Test suites are still not supported) and execute those tests programmatically in a sequential manner. 
 * The "Test Runner.Folder" implementation works on disk and discover all tests under a specific folder, recursively or not. 
 * The "Test Runner.Project" implementation works on a project reference and discovers all tests under a specific virtual folder. 
 * The "Test Runner.Collection" allows for a collection of Test Runners to be configured and run as a single object. This feature is for advanced users who will want to have flexibility in defining their own test automation integrations from multiple sources.
 
-The "Test Runner" method is slower that the strictly-defined test cases, but is flexible and allows for Command Line execution and Quick Drop plugin integration.  
+The "Test Runner.Folder" and "Test Runner.Project" methods are slower that the strictly-defined test cases because they rely on VI Server for test discovery, but they offer flexibility and allow for both "Command Line execution" and "Quick Drop plugin" integration. 
+
+## Customized Test Runners
+The Test Runner base class also comes with a Tools menu shortcut which scripts the instantiation of a new derived Test Runner class. This Test Runner derivation permits to create the equivalent of recursive Test Suites. The base class handles pre- and post-Test Suite callbacks as well as setUp and tearDown for each Test Runner. This strategy can be leveraged to create complex collections of Test Runners, which essentially act as a traditional Test Suite.
+
+_Add an image here for the Test Runner palette + a link to a demo of the Test Runner in action_
 
 ## Command Line Interface support
 Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file. Syntax is available in this Wiki page: [Command Line Interface](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface).
