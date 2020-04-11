@@ -17,10 +17,11 @@ In this version, we've extended the report to include an optional "Execution Tim
 _Add an image here for execution time option + example of test report_
 
 ## Programmatic discovery and execution of tests by source folder or project reference
-Caraya introduces a Test Runner base class which declinates in three flavors available in the palette: Folder, Project and Collection.
+Caraya introduces a Test Runner base class which declinates in four flavors available in the palette: Folder, Project, Class and Collection.
 This enhancement allows programmatic discovery of tests that are not part of a specific test suite (nested Test suites are still not supported) and execute those tests programmatically in a sequential manner. 
 * The "Test Runner.Folder" implementation works on disk and discover all tests under a specific folder, recursively or not. 
 * The "Test Runner.Project" implementation works on a project reference and discovers all tests under a specific virtual folder. 
+* The "Test Runner.Class" allows to discover and execute the tests that are found in the class' public methods. Class instance injection is supported to configure a test.
 * The "Test Runner.Collection" allows for a collection of Test Runners to be configured and run as a single object. This feature is for advanced users who will want to have flexibility in defining their own test automation integrations from multiple sources.
 
 The "Test Runner.Folder" and "Test Runner.Project" methods are slower that the strictly-defined test cases because they rely on VI Server for test discovery, but they offer flexibility and allow for both "Command Line execution" and "Quick Drop plugin" integration. 
