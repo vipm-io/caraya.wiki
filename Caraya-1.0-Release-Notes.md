@@ -5,31 +5,31 @@ This is a change to take advantage of improvements brought by newer versions of 
 ## Assertions are uniquely identified
 We've added a unique identifier to each assertion calls in order to facilitate the identification of individual tests even in the case of use of redundant test labels such as when assertions are run in a loop or in parallel with the same call chain. This feature also allowed Caraya to fix a few bugs resulting from the name collisions, as well as allowing the assertions to be sorted by time of execution instead of being sorted alphabetically. 
 
+## Tests are also uniquely identified
+A test is a VI that uses the "Define Test" method to declare that any subsequent assertions should be registered with the Test Manager. Each test is now being given a unique identifier which the assertions use for hierarchization instead of relying on Call Chain. The call chain is still used in the framework, but this unique identifier for tests serves at separating tests that share the same call chain but with different labels.
+
 ## Verbose option for detailed failure descriptions
 We've added an optional "Verbose" flag to the Test Suites to allow Assertions to report a more detailed explanation of the reason for failures. Because Caraya is renowned for being the fastest Unit Test framework in LabVIEW, we wanted to keep it that way and decided to make this feature default to False. 
-
-_Add an image here for verbose option_
 
 ## JUnit XML report extension
 In release 0.6, custom test reports were introduced, including a JUnit compatible report.
 In this version, we've extended the report to include an optional "Execution Time (s)" terminal on each assertion. Because Caraya is assertion-based, it can run headless without a Test Manager aggregating the results. It is therfore the responsibility of the developer to provide execution time metrics if this is needed.
 
-_Add an image here for execution time option + example of test report_
-
-## Programmatic discovery and execution of tests by source folder or project reference
-Caraya introduces a Test Runner base class which declinates in four flavors available in the palette: Folder, Project, Class and Collection.
-This enhancement allows programmatic discovery of tests that are not part of a specific test suite (nested Test suites are still not supported) and execute those tests programmatically in a sequential manner. 
+## Programmatic discovery and execution of tests by source folder, class instance or project reference
+For advanced users, Caraya introduces a Test Runner base class which declinates in four flavors available in the Advanced Palette: Folder, Project, Class and Collection.
+This enhancement allows programmatic discovery of tests that are not part of a specific test suite and execute those tests programmatically in a sequential manner. 
 * The "Test Runner.Folder" implementation works on disk and discover all tests under a specific folder, recursively or not. 
 * The "Test Runner.Project" implementation works on a project reference and discovers all tests under a specific virtual folder. 
 * The "Test Runner.Class" allows to discover and execute the tests that are found in the class' public methods. Class instance injection is supported to configure a test.
 * The "Test Runner.Collection" allows for a collection of Test Runners to be configured and run as a single object. This feature is for advanced users who will want to have flexibility in defining their own test automation integrations from multiple sources.
 
-The "Test Runner.Folder" and "Test Runner.Project" methods are slower that the strictly-defined test cases because they rely on VI Server for test discovery, but they offer flexibility and allow for both "Command Line execution" and "Quick Drop plugin" integration. 
+The "Test Runner.Folder", "Test Runner.Class" and "Test Runner.Project" methods are slower that the strictly-defined test cases because they rely on VI Server for test discovery, but they offer flexibility and allow for both "Command Line execution" and "Quick Drop plugin" integration. They should be reserved to those users that want to extend the framework or use it in as part of their automated integration strategy.
+
+## Polymorphic "**Run Test**" method
+The Test Runners are definitely for advanced users with very specific use cases which are not easily handled. But we've thought about the more traditional workflow as well and created a convenient polymorphic "Run Tests" method to wrap the most useful experience. It is available on the main palette page, next to the "_Define Test_" and "_Assert_" methods.
 
 ## Customized Test Runners
 The Test Runner base class also comes with a Tools menu shortcut which scripts the instantiation of a new derived Test Runner class. This Test Runner derivation permits to create the equivalent of recursive Test Suites. The base class handles pre- and post-Test Suite callbacks as well as setUp and tearDown for each Test Runner. This strategy can be leveraged to create complex collections of Test Runners, which essentially act as a traditional Test Suite.
-
-_Add an image here for the Test Runner palette + a link to a demo of the Test Runner in action_
 
 ## Command Line Interface support
 Caraya now integrates with automation tools for CI/CD. It supports command line interface executable for testing all VIs in a folder and returning jUnit xml into a specified file. Syntax is available in this Wiki page: [Command Line Interface](https://github.com/JKISoftware/Caraya/wiki/Command-Line-Interface).
