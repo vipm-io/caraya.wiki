@@ -28,6 +28,10 @@ The "Test Runner.Folder", "Test Runner.Class" and "Test Runner.Project" methods 
 ## Polymorphic "**Run Test**" method
 The Test Runners are definitely for advanced users with very specific use cases which are not easily handled. But we've thought about the more traditional workflow as well and created a convenient polymorphic "Run Tests" method to wrap the most useful experience. It is available on the main palette page, next to the "_Define Test_" and "_Assert_" methods.
 
+The "Run Tests" method supports a wide variety of scalar or array input types such as VI Path, VI Refnum, Folder, Class path, Object instance and project refnum. In each case, the framework discovers the defined tests which can be run and executes them serially. A Test Report or Test Path (xml or txt) can be supplied to directly output the report to file.
+
+The class instance variant is particularly interesting with the capability to inject a pre-configured object (standard 4x2x2x4 connector supported only) and run all tests defined in a publicaly accessible method.
+
 ## Customized Test Runners
 The Test Runner base class also comes with a Tools menu shortcut which scripts the instantiation of a new derived Test Runner class. This Test Runner derivation permits to create the equivalent of recursive Test Suites. The base class handles pre- and post-Test Suite callbacks as well as setUp and tearDown for each Test Runner. This strategy can be leveraged to create complex collections of Test Runners, which essentially act as a traditional Test Suite.
 
