@@ -43,7 +43,7 @@ The 7000-7999 code range has been chosen for all Caraya framework errors. A wiki
 ## Minor Fixes
 We've fixed some minor issues in the UI where sometimes an error dialog might occur.
 
-# Details
+# Fixed Issues (details)
 * [Fix: 4] Fixed the intermittent error 1 when destroying Test Suites
 * [Fix: 34] Added an optional "Execution Time (us)" terminal to assertion methods for reporting
 * [Fix: 40] Assertions are now sorted in order they occur instead of ascending alphabetically
