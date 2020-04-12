@@ -22,6 +22,9 @@ For backward-compatibility reasons, the default Assert error will remain error 1
 * 7102: At least one test is not in a scope that allows it to be run programmatically.
 * 7103: Project reference is invalid
 * 7104: Function is not available in a real-time target
+* 7105: Invalid or non-existent path
+* 7106: Unsupported file type
+* 7107: Undefined object
 
 ## Batch Tester Error (7200 - 7229)
 * 7200: Generic Test Manager error (ex: Unhandled state)
