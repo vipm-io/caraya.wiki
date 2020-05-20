@@ -1,4 +1,12 @@
-# What's New
+# Get Caraya
+Looking to install the latest release of Caraya?
+
+Download and install it with VIPM:
+https://www.vipm.io/package/jki_lib_caraya
+
+# What's New in 1.0
+First, it's important to note that even though this is a 1.0 release, Caraya has been around for ~5 years. We've labelled this as the 1.0 release, because it's been extremely stable over the years and there are lots of usability refinements in this new release. We hope you enjoy it. Here's what's new...
+
 ## Upgraded the source code to LabVIEW 2013
 This is a change to take advantage of improvements brought by newer versions of LabVIEW, such as separate compile code, as well as benefitting from increased stability of classes and compiler optimizations.
 
