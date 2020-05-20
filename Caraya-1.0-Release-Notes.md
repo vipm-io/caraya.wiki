@@ -11,6 +11,11 @@ A test is a VI that uses the "Define Test" method to declare that any subsequent
 ## Verbose option for detailed failure descriptions
 We've added an optional "Verbose" flag to the Test Suites to allow Assertions to report a more detailed explanation of the reason for failures. Because Caraya is renowned for being the fastest Unit Test framework in LabVIEW, we wanted to keep it that way and decided to make this feature default to False. 
 
+## Quick Drop Shorcuts
+To make everyone's life easier, we've cleaned up assertions names and created a drop VI in the palette to make it balzingly fast and simple to create a new test.
+
+Just type "**New Test**" in the Quick Drop window and you can Define-drop a new test in a second.
+
 ## JUnit XML report extension
 In release 0.6, custom test reports were introduced, including a JUnit compatible report.
 In this version, we've extended the report to include an optional "Execution Time (s)" terminal on each assertion. Because Caraya is assertion-based, it can run headless without a Test Manager aggregating the results. It is therfore the responsibility of the developer to provide execution time metrics if this is needed.
