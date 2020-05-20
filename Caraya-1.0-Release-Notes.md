@@ -67,6 +67,7 @@ Thanks to the community members for their issue reports, feature requests, code 
 * arjen-hiemstra (@arjen-hiemstra)
 * Carlo (@carlodri)
 * Cyril Gambini (@CygaLV)
+* Sam Kaley (@skaley)
 * Jim Kring (@jimkring)
 * kosist (@kosist)
 * Piotr Kruczkowski (@Primary-Key)
