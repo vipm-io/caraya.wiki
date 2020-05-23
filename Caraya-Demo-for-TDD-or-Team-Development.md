@@ -4,4 +4,6 @@ In this tutorial, I demonstrate how to build a test harness from a series of tes
 
 The easiest way to learn how to do this is to [Watch this Video Here](https://www.youtube.com/watch?v=Jiby-pe5GLQ):
 
-[![image](https://user-images.githubusercontent.com/381432/50618668-42884700-0ea9-11e9-8707-e7c16f264b1d.png)](https://www.youtube.com/watch?v=Jiby-pe5GLQ)
+
+
+[![image](https://i9.ytimg.com/vi/Jiby-pe5GLQ/mq1.jpg?sqp=CK-jpPYF&rs=AOn4CLBr7cB_2w6qrJyT_7Oh-hVNvKvtlg)](https://www.youtube.com/watch?v=Jiby-pe5GLQ)
