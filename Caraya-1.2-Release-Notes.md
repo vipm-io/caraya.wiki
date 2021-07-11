@@ -23,6 +23,8 @@ This minor version includes features to build into PPL, provides Caraya library 
 * [Fix: 131] Almost equal now reports a verbose UTF-8 compatible string
 * [Fix: 133] Handling of linker info errors during test discovery step in Test Runners.
 * [Fix: 135] Caraya library path now resolves for PPLs, EXE and project-specific installs
+* [Fix: 137] Fixes the context in which TestRunner is executing
+* [Fix: 138] Fixes the incorrect re-run of last test in Test Manager UI when no tests found
 
 # Contributors
 Thanks for all the contributions that led to this release, whether by reporting bugs, requesting features that made it to release or by lending a hand in fixing issues or releasing features:
@@ -35,6 +37,7 @@ Thanks for all the contributions that led to this release, whether by reporting 
 * Philip Lundeen (@plundeen)
 * Stephen Loftus-Mercer (@SRM256)
 * Blake Mitchell (@bmitc)
+* Pascal Neuperger (@logmanoriginal)
 * Francois Normandin (@francois-normandin)
 * Felipe Pinheiro Silva (@felipefoz)
 
