@@ -15,4 +15,4 @@ Release Notes
 * [Caraya 0.6.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-0.6.0-Release-Notes)
 * [Caraya 1.0.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.0-Release-Notes)
 * [Caraya 1.1.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.1-Release-Notes)
-* [Caraya 1.2.0 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.2-Release-Notes)
+* [Caraya 1.2.1 Release Notes](https://github.com/JKISoftware/Caraya/wiki/Caraya-1.2-Release-Notes)
